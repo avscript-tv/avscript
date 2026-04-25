@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.13">
+  <resources>
+        <format id="rTL" name="FFVideoFormat1080p25" frameDuration="1/25s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+        <format id="rF2000" name="FFVideoFormat1080p25" frameDuration="1/25s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+        <asset id="a_A02_subota" name="02_subota" start="0s" duration="40446/25s" hasVideo="1" hasAudio="1" format="rF2000"><media-rep kind="original-media" src="file:///RELINK/02_subota.mp4"/></asset>
+        <asset id="a_A373_1568_01" name="373_1568_01" start="0s" duration="105/25s" hasVideo="1" hasAudio="1" format="rF2000"><media-rep kind="original-media" src="file:///RELINK/373_1568_01.mp4"/></asset>
+  </resources>
+  <library location="file:///RELINK/AVScript.fcpbundle/">
+    <event name="AVScript">
+      <project name="AVScript Timeline" modDate="2025-09-11 23:17:22 +0000">
+        <sequence format="rTL" duration="181/25s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip ref="a_A02_subota" offset="0/25s" name="02_subota" start="51/25s" duration="96/25s" audioRole="dialogue"/>
+            <asset-clip ref="a_A373_1568_01" offset="96/25s" name="373_1568_01" start="10/25s" duration="85/25s" audioRole="dialogue"/>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

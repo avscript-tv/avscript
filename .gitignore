@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Local autosave / sessions
+xml exchange/autosave.avs
+xml exchange/autosave.json
+*.avspkg
+*.log
+logs/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Env / secrets
+.env
+.env.*

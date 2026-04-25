@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+
+<fcpxml version="1.13">
+    <resources>
+        <format id="r1" name="FFVideoFormat1080p2398" frameDuration="1001/24000s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+        <asset id="r2" name="Audio_Video_Sync_23,98_HEVC_1080p-by_PhotoJoseph" uid="B4B2B619174B0F56A131E2908CB52886" start="0s" duration="2882880/24000s" hasVideo="1" format="r1" hasAudio="1" videoSources="1" audioSources="1" audioChannels="2" audioRate="48000">
+            <media-rep kind="original-media" sig="B4B2B619174B0F56A131E2908CB52886" src="file:///RELINK/Audio_Video_Sync_23,98_HEVC_1080p-by_PhotoJoseph.mov">
+                
+            </media-rep>
+            <metadata>
+                <md key="com.apple.proapps.studio.rawToLogConversion" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemProfileName" value="HD (1-1-1)"/>
+                <md key="com.apple.proapps.studio.cameraISO" value="0"/>
+                <md key="com.apple.proapps.studio.cameraColorTemperature" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemCodecs">
+                    <array>
+                        <string>HEVC</string>
+                        <string>Linear PCM</string>
+                    </array>
+                </md>
+                <md key="com.apple.proapps.mio.ingestDate" value="2025-09-12 09:17:54 +0200"/>
+            </metadata>
+        </asset>
+        <asset id="r3" name="Audio_Video_Sync_24,00_HEVC_1080p-by_PhotoJoseph" uid="A401C867CAB51ADCA0F2211338A2FE64" start="0s" duration="120s" hasVideo="1" format="r4" hasAudio="1" videoSources="1" audioSources="1" audioChannels="2" audioRate="48000">
+            <media-rep kind="original-media" sig="A401C867CAB51ADCA0F2211338A2FE64" src="file:///RELINK/Audio_Video_Sync_24,00_HEVC_1080p-by_PhotoJoseph.mov">
+                
+            </media-rep>
+            <metadata>
+                <md key="com.apple.proapps.studio.rawToLogConversion" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemProfileName" value="HD (1-1-1)"/>
+                <md key="com.apple.proapps.studio.cameraISO" value="0"/>
+                <md key="com.apple.proapps.studio.cameraColorTemperature" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemCodecs">
+                    <array>
+                        <string>HEVC</string>
+                        <string>Linear PCM</string>
+                    </array>
+                </md>
+                <md key="com.apple.proapps.mio.ingestDate" value="2025-09-12 09:17:54 +0200"/>
+            </metadata>
+        </asset>
+        <format id="r4" name="FFVideoFormat1080p24" frameDuration="1000/24000s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+        <asset id="r5" name="Audio_Video_Sync_25,00_HEVC_1080p-by_PhotoJoseph" uid="633743F43CB1C9D988C9843E417676B1" start="0s" duration="120s" hasVideo="1" format="r6" hasAudio="1" videoSources="1" audioSources="1" audioChannels="2" audioRate="48000">
+            <media-rep kind="original-media" sig="633743F43CB1C9D988C9843E417676B1" src="file:///RELINK/Audio_Video_Sync_25,00_HEVC_1080p-by_PhotoJoseph.mov">
+                
+            </media-rep>
+            <metadata>
+                <md key="com.apple.proapps.studio.rawToLogConversion" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemProfileName" value="HD (1-1-1)"/>
+                <md key="com.apple.proapps.studio.cameraISO" value="0"/>
+                <md key="com.apple.proapps.studio.cameraColorTemperature" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemCodecs">
+                    <array>
+                        <string>HEVC</string>
+                        <string>Linear PCM</string>
+                    </array>
+                </md>
+                <md key="com.apple.proapps.mio.ingestDate" value="2025-09-12 09:17:54 +0200"/>
+            </metadata>
+        </asset>
+        <format id="r6" name="FFVideoFormat1080p25" frameDuration="1000/25000s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+        <asset id="r7" name="Audio_Video_Sync_29,97_HEVC_1080p-by_PhotoJoseph" uid="DD53D81F2D0AFA0210C98C79D1B119CC" start="0s" duration="3603600/30000s" hasVideo="1" format="r8" hasAudio="1" videoSources="1" audioSources="1" audioChannels="2" audioRate="48000">
+            <media-rep kind="original-media" sig="DD53D81F2D0AFA0210C98C79D1B119CC" src="file:///RELINK/Audio_Video_Sync_29,97_HEVC_1080p-by_PhotoJoseph.mov">
+                
+            </media-rep>
+            <metadata>
+                <md key="com.apple.proapps.studio.rawToLogConversion" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemProfileName" value="HD (1-1-1)"/>
+                <md key="com.apple.proapps.studio.cameraISO" value="0"/>
+                <md key="com.apple.proapps.studio.cameraColorTemperature" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemCodecs">
+                    <array>
+                        <string>HEVC</string>
+                        <string>Linear PCM</string>
+                    </array>
+                </md>
+                <md key="com.apple.proapps.mio.ingestDate" value="2025-09-12 09:17:54 +0200"/>
+            </metadata>
+        </asset>
+        <format id="r8" name="FFVideoFormat1080p2997" frameDuration="1001/30000s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+        <asset id="r9" name="Audio_Video_Sync_50,00_HEVC_1080p-by_PhotoJoseph" uid="15E601EDA6C62669A184C67179E5A606" start="0s" duration="120s" hasVideo="1" format="r10" hasAudio="1" videoSources="1" audioSources="1" audioChannels="2" audioRate="48000">
+            <media-rep kind="original-media" sig="15E601EDA6C62669A184C67179E5A606" src="file:///RELINK/Audio_Video_Sync_50,00_HEVC_1080p-by_PhotoJoseph.mov">
+                
+            </media-rep>
+            <metadata>
+                <md key="com.apple.proapps.studio.rawToLogConversion" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemProfileName" value="HD (1-1-1)"/>
+                <md key="com.apple.proapps.studio.cameraISO" value="0"/>
+                <md key="com.apple.proapps.studio.cameraColorTemperature" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemCodecs">
+                    <array>
+                        <string>HEVC</string>
+                        <string>Linear PCM</string>
+                    </array>
+                </md>
+                <md key="com.apple.proapps.mio.ingestDate" value="2025-09-12 09:17:54 +0200"/>
+            </metadata>
+        </asset>
+        <format id="r10" name="FFVideoFormat1080p50" frameDuration="1000/50000s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+        <asset id="r11" name="Audio_Video_Sync_59,94_HEVC_1080p-by_PhotoJoseph" uid="F1978CB567C3C093643E53594DAE7FCF" start="0s" duration="7207200/60000s" hasVideo="1" format="r12" hasAudio="1" videoSources="1" audioSources="1" audioChannels="2" audioRate="48000">
+            <media-rep kind="original-media" sig="F1978CB567C3C093643E53594DAE7FCF" src="file:///RELINK/Audio_Video_Sync_59,94_HEVC_1080p-by_PhotoJoseph.mov">
+                
+            </media-rep>
+            <metadata>
+                <md key="com.apple.proapps.studio.rawToLogConversion" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemProfileName" value="HD (1-1-1)"/>
+                <md key="com.apple.proapps.studio.cameraISO" value="0"/>
+                <md key="com.apple.proapps.studio.cameraColorTemperature" value="0"/>
+                <md key="com.apple.proapps.spotlight.kMDItemCodecs">
+                    <array>
+                        <string>HEVC</string>
+                        <string>Linear PCM</string>
+                    </array>
+                </md>
+                <md key="com.apple.proapps.mio.ingestDate" value="2025-09-12 09:17:54 +0200"/>
+            </metadata>
+        </asset>
+        <format id="r12" name="FFVideoFormat1080p5994" frameDuration="1001/60000s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+    </resources>
+    <library location="file:///RELINK/test.fcpbundle/">
+        <event name="9.09.2025." uid="128246F7-196F-45F5-898A-8A4F57660519">
+            <project name="AVs 23,98 HD" uid="BF86BBB0-8E02-4AB9-9D73-2EBD632929DF" modDate="2025-09-12 09:18:43 +0200">
+                <sequence format="r1" duration="87687600/120000s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+                    <spine>
+                        <asset-clip ref="r2" offset="0s" name="Audio_Video_Sync_23,98_HEVC_1080p-by_PhotoJoseph" duration="2882880/24000s" tcFormat="NDF" audioRole="dialogue">
+                            <keyword start="0s" duration="2882880/24000s" value="hd, video source"/>
+                        </asset-clip>
+                        <asset-clip ref="r3" offset="2882880/24000s" name="Audio_Video_Sync_24,00_HEVC_1080p-by_PhotoJoseph" duration="3003/25s" format="r4" tcFormat="NDF" audioRole="dialogue">
+                            <conform-rate srcFrameRate="24"/>
+                            <keyword start="0s" duration="120s" value="hd, video source"/>
+                        </asset-clip>
+                        <asset-clip ref="r5" offset="5765760/24000s" name="Audio_Video_Sync_25,00_HEVC_1080p-by_PhotoJoseph" duration="1001/8s" format="r6" tcFormat="NDF" audioRole="dialogue">
+                            <conform-rate srcFrameRate="25"/>
+                            <keyword start="0s" duration="120s" value="hd, video source"/>
+                        </asset-clip>
+                        <asset-clip ref="r7" offset="8768760/24000s" name="Audio_Video_Sync_29,97_HEVC_1080p-by_PhotoJoseph" duration="3603600/30000s" format="r8" tcFormat="NDF" audioRole="dialogue">
+                            <conform-rate scaleEnabled="0" srcFrameRate="29.97"/>
+                            <keyword start="0s" duration="3603600/30000s" value="hd, video source"/>
+                        </asset-clip>
+                        <asset-clip ref="r9" offset="58258200/120000s" name="Audio_Video_Sync_50,00_HEVC_1080p-by_PhotoJoseph" duration="1001/8s" format="r10" tcFormat="NDF" audioRole="dialogue">
+                            <conform-rate srcFrameRate="50"/>
+                            <keyword start="0s" duration="120s" value="hd, video source"/>
+                        </asset-clip>
+                        <asset-clip ref="r11" offset="73273200/120000s" name="Audio_Video_Sync_59,94_HEVC_1080p-by_PhotoJoseph" duration="7207200/60000s" format="r12" tcFormat="NDF" audioRole="dialogue">
+                            <conform-rate scaleEnabled="0" srcFrameRate="59.94"/>
+                            <keyword start="0s" duration="7207200/60000s" value="hd, video source"/>
+                        </asset-clip>
+                    </spine>
+                </sequence>
+            </project>
+        </event>
+        <smart-collection name="Projects" match="all">
+            <match-clip rule="is" type="project"/>
+        </smart-collection>
+        <smart-collection name="All Video" match="any">
+            <match-media rule="is" type="videoOnly"/>
+            <match-media rule="is" type="videoWithAudio"/>
+        </smart-collection>
+        <smart-collection name="Audio Only" match="all">
+            <match-media rule="is" type="audioOnly"/>
+        </smart-collection>
+        <smart-collection name="Stills" match="all">
+            <match-media rule="is" type="stills"/>
+        </smart-collection>
+        <smart-collection name="Favorites" match="all">
+            <match-ratings value="favorites"/>
+        </smart-collection>
+    </library>
+</fcpxml>

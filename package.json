@@ -1,0 +1,7 @@
+{
+  "name": "avscript",
+  "version": "2.0.0",
+  "description": "Local browser-based tool for marking video clips (IN/OUT) and exporting FCPXML for Final Cut Pro.",
+  "license": "MIT",
+  "private": true
+}
